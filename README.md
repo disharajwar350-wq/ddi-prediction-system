@@ -25,11 +25,7 @@ learning backend (Graph Neural Network).
 ## Project Structure
 - `/java-backend` — Spring Boot MVC application (NetBeans)
 - `/python-ml` — Flask API with trained GNN model (VS Code)
-
-## Course
-Advanced Java Programming & Web Technologies (PAMCA603)
-Vellore Institute of Technology, Chennai — Winter Semester 2025–2026
-
+  
 ## Author
 Disha Rajwar | Reg No: 25MCA1076
 Under the guidance of Dr. Jeya Mala, SCOPE
